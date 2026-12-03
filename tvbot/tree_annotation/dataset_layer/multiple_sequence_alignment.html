@@ -1,0 +1,1473 @@
+
+<!DOCTYPE HTML>
+<html lang="" >
+    <head>
+        <meta charset="UTF-8">
+        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+        <title>multiple sequence alignment · GitBook</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="GitBook 3.2.3">
+        
+        
+        
+    
+    <link rel="stylesheet" href="../../gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-search/search.css">
+                
+            
+                
+                <link rel="stylesheet" href="../../gitbook/gitbook-plugin-fontsettings/website.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="../../gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="../../gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="../legend.html" />
+    
+    
+    <link rel="prev" href="gene_cluster.html" />
+    
+
+    </head>
+    <body>
+        
+<div class="book">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="Type to search" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter " data-level="1.1" data-path="../../">
+            
+                <a href="../../">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="../../user_interface/">
+            
+                <a href="../../user_interface/">
+            
+                    
+                    User interface
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.1" data-path="../../user_interface/canvas.html">
+            
+                <a href="../../user_interface/canvas.html">
+            
+                    
+                    Canvas
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2" data-path="../../user_interface/attribute_control_panel.html">
+            
+                <a href="../../user_interface/attribute_control_panel.html">
+            
+                    
+                    Attributes control panel
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.2.1" data-path="../../user_interface/attribute_main/data.html">
+            
+                <a href="../../user_interface/attribute_main/data.html">
+            
+                    
+                    data
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.2" data-path="../../user_interface/attribute_main/canvas.html">
+            
+                <a href="../../user_interface/attribute_main/canvas.html">
+            
+                    
+                    canvas
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.3" data-path="../../user_interface/attribute_main/leaves.html">
+            
+                <a href="../../user_interface/attribute_main/leaves.html">
+            
+                    
+                    leaves
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.4" data-path="../../user_interface/attribute_main/branches.html">
+            
+                <a href="../../user_interface/attribute_main/branches.html">
+            
+                    
+                    branches
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.5" data-path="../../user_interface/attribute_main/foldedClade.html">
+            
+                <a href="../../user_interface/attribute_main/foldedClade.html">
+            
+                    
+                    folded clade
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.6" data-path="../../user_interface/attribute_main/lengthAxis.html">
+            
+                <a href="../../user_interface/attribute_main/lengthAxis.html">
+            
+                    
+                    length axis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.7" data-path="../../user_interface/attribute_main/scaleLegend.html">
+            
+                <a href="../../user_interface/attribute_main/scaleLegend.html">
+            
+                    
+                    scale legend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.8" data-path="../../user_interface/attribute_main/BTLegend.html">
+            
+                <a href="../../user_interface/attribute_main/BTLegend.html">
+            
+                    
+                    BT legend
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.9" data-path="../../user_interface/attribute_main/reset.html">
+            
+                <a href="../../user_interface/attribute_main/reset.html">
+            
+                    
+                    reset
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.10" data-path="../../user_interface/attribute_main/nodeAges.html">
+            
+                <a href="../../user_interface/attribute_main/nodeAges.html">
+            
+                    
+                    node ages
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.11" data-path="../../user_interface/attribute_main/export.html">
+            
+                <a href="../../user_interface/attribute_main/export.html">
+            
+                    
+                    export
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.3" data-path="../../user_interface/layer_data_panel.html">
+            
+                <a href="../../user_interface/layer_data_panel.html">
+            
+                    
+                    Layers panel
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.3.1" data-path="../../user_interface/layers_panel/layer_data_files_manager.html">
+            
+                <a href="../../user_interface/layers_panel/layer_data_files_manager.html">
+            
+                    
+                    Layer data files manager
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.3.2" data-path="../../user_interface/layers_panel/Layers_manager.html">
+            
+                <a href="../../user_interface/layers_panel/Layers_manager.html">
+            
+                    
+                    Layers manager
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="../">
+            
+                <a href="../">
+            
+                    
+                    Tree annotation
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="../dataset_layer_data_file.html">
+            
+                <a href="../dataset_layer_data_file.html">
+            
+                    
+                    Dataset layer data file
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="../dataset_layer.html">
+            
+                <a href="../dataset_layer.html">
+            
+                    
+                    Dataset layer
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.2.1" data-path="modify_leaves_name.html">
+            
+                <a href="modify_leaves_name.html">
+            
+                    
+                    modify leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.2" data-path="append_leaves_name.html">
+            
+                <a href="append_leaves_name.html">
+            
+                    
+                    append leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.3" data-path="append_superscript_to_leaves_name.html">
+            
+                <a href="append_superscript_to_leaves_name.html">
+            
+                    
+                    append superscript to leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.4" data-path="word_italic.html">
+            
+                <a href="word_italic.html">
+            
+                    
+                    word italic
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.5" data-path="color_categories_of_leaves_name.html">
+            
+                <a href="color_categories_of_leaves_name.html">
+            
+                    
+                    color categories of leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.6" data-path="custom_font_style_of_leaves_name.html">
+            
+                <a href="custom_font_style_of_leaves_name.html">
+            
+                    
+                    custom font style of leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.7" data-path="color_categories_of_branches.html">
+            
+                <a href="color_categories_of_branches.html">
+            
+                    
+                    color categories of branches
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.8" data-path="color_block_of_leaves_name.html">
+            
+                <a href="color_block_of_leaves_name.html">
+            
+                    
+                    color block of leaves name
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.9" data-path="add_symbol.html">
+            
+                <a href="add_symbol.html">
+            
+                    
+                    add symbol
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.10" data-path="pie_chart.html">
+            
+                <a href="pie_chart.html">
+            
+                    
+                    pie chart
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.11" data-path="branch_pie_chart.html">
+            
+                <a href="branch_pie_chart.html">
+            
+                    
+                    branch pie chart
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.12" data-path="base_bar_plot.html">
+            
+                <a href="base_bar_plot.html">
+            
+                    
+                    base bar plot
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.13" data-path="bar_plot_with_category.html">
+            
+                <a href="bar_plot_with_category.html">
+            
+                    
+                    bar plot with category
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.14" data-path="base_lollipop_plot.html">
+            
+                <a href="base_lollipop_plot.html">
+            
+                    
+                    base lollipop plot
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.15" data-path="lollipop_plot_with_category.html">
+            
+                <a href="lollipop_plot_with_category.html">
+            
+                    
+                    lollipop plot with category
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.16" data-path="stacked_bar_plot.html">
+            
+                <a href="stacked_bar_plot.html">
+            
+                    
+                    stacked bar plot
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.17" data-path="bubble_plot.html">
+            
+                <a href="bubble_plot.html">
+            
+                    
+                    bubble plot
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.18" data-path="base_box_plot.html">
+            
+                <a href="base_box_plot.html">
+            
+                    
+                    base box plot
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.19" data-path="box_plot_with_category.html">
+            
+                <a href="box_plot_with_category.html">
+            
+                    
+                    box plot with category
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.20" data-path="heatmap.html">
+            
+                <a href="heatmap.html">
+            
+                    
+                    heatmap
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.21" data-path="binary_type_1.html">
+            
+                <a href="binary_type_1.html">
+            
+                    
+                    binary type 1
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.22" data-path="binary_type_2.html">
+            
+                <a href="binary_type_2.html">
+            
+                    
+                    binary type 2
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.23" data-path="text_label.html">
+            
+                <a href="text_label.html">
+            
+                    
+                    text map
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.24" data-path="text_label_with_category.html">
+            
+                <a href="text_label_with_category.html">
+            
+                    
+                    text map with category
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.25" data-path="branch_text_label.html">
+            
+                <a href="branch_text_label.html">
+            
+                    
+                    branch text label
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.26" data-path="link_between_two_nodes.html">
+            
+                <a href="link_between_two_nodes.html">
+            
+                    
+                    link between two nodes
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.27" data-path="geologic_time_scale.html">
+            
+                <a href="geologic_time_scale.html">
+            
+                    
+                    geologic time scale
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.28" data-path="motif_MEME.html">
+            
+                <a href="motif_MEME.html">
+            
+                    
+                    motif MEME
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.29" data-path="gene_cluster.html">
+            
+                <a href="gene_cluster.html">
+            
+                    
+                    gene cluster
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter active" data-level="1.3.2.30" data-path="multiple_sequence_alignment.html">
+            
+                <a href="multiple_sequence_alignment.html">
+            
+                    
+                    multiple sequence alignment
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="../legend.html">
+            
+                <a href="../legend.html">
+            
+                    
+                    Legend
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="../../svg_elements/">
+            
+                <a href="../../svg_elements/">
+            
+                    
+                    Svg elements
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="../../svg_elements/text.html">
+            
+                <a href="../../svg_elements/text.html">
+            
+                    
+                    text
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="../../svg_elements/rect.html">
+            
+                <a href="../../svg_elements/rect.html">
+            
+                    
+                    rect
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="../../svg_elements/circle.html">
+            
+                <a href="../../svg_elements/circle.html">
+            
+                    
+                    circle
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="../../svg_elements/line.html">
+            
+                <a href="../../svg_elements/line.html">
+            
+                    
+                    line
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="../../svg_elements/path.html">
+            
+                <a href="../../svg_elements/path.html">
+            
+                    
+                    path
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
+            Published with GitBook
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="../.." >multiple sequence alignment</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <p><img src="img/multiple_sequence_alignment/multiple_sequence_alignment.jpg" alt="A phylogenetic tree with aligned nucleotide sequences, a column axis, a consensus sequence, a conservation bar, a consensus logo, and an occupancy bar"></p>
+<h1 id="layer-data">Layer data</h1>
+<p><a href="https://chiplot.online/normalTree.html?originalJsonDataUri=/static/xiaochiPlot/gallery/normalTree/multiple_sequence_alignments.json" target="_blank"><strong>View example tree and data</strong></a></p>
+<p>The <code>multiple sequence alignments</code> layer places an existing nucleotide or protein alignment beside the matching leaves of a normal tree (<code>normalTree</code>). It does not align sequences for you. Each row is centered on its leaf, and the axis numbers the original alignment columns, including gaps.</p>
+<h2 id="add-an-alignment-layer">Add an alignment layer</h2>
+<ol>
+<li>Load a tree on the normal tree page.</li>
+<li>In <strong>Layer Data</strong>, click <code>+</code> and upload an aligned FASTA file: <code>.fasta</code>, <code>.fa</code>, <code>.aln</code>, <code>.faa</code>, or <code>.fna</code>. An <code>.aln</code> file must contain FASTA, not CLUSTAL-format text.</li>
+<li>Select the uploaded file and click <code>+</code> below <strong>Layers</strong>. Select <code>multiple sequence alignments</code> under <strong>Layer type</strong>.</li>
+<li>Check <strong>Sequence</strong> and click <strong>Add</strong>. Click the new layer name to open its controls.</li>
+</ol>
+<p>The Add dialog shows <strong>Sequence ID</strong> and <strong>Sequence</strong> for up to 10 records. A sequence longer than 100 alignment characters is shown as its first 100 characters followed by <code>...</code>. Gaps count toward the 100-character display limit. The <strong>Layer Data</strong> view button shows the full sequences as FASTA text. The preview limit does not affect drawing, calculations, or saved drawing state.</p>
+<h2 id="fasta-requirements">FASTA requirements</h2>
+<ul>
+<li>Start each record with <code>&gt;</code> and a non-empty ID. Only the first whitespace-delimited field is used as the ID; the rest of the header is a description. IDs must be unique within the file.</li>
+<li>Sequence lines may wrap. Whitespace in sequence lines is ignored. Every record must have a non-empty sequence, and all sequences must have the same aligned length after whitespace is removed. The reader accepts letters, <code>-</code>, <code>.</code>, and <code>*</code>. Both <code>-</code> and <code>.</code> are gaps; <code>*</code> can represent a protein stop.</li>
+<li>Match the original leaf ID exactly, including case and leading zeros. A changed tree display label does not change the match. Partial matches produce a warning and draw only the matched rows. If no IDs match, the layer is not added. Unmatched leaves do not become all-gap rows.</li>
+</ul>
+<h2 id="example-tree-and-alignments">Example tree and alignments</h2>
+<p>Save the following tree as <code>example.treefile</code>. Save either alignment as indicated and load it as a layer. These small examples are for practice; they are not the data used in the image above.</p>
+<pre><code class="lang-newick">((Sample_A:1,Sample_B:1):1,(Sample_C:1,(Sample_D:1,Sample_E:1):0.5):1);
+</code></pre>
+<p><strong>Nucleotide alignment &#x2014; <code>example.fna</code></strong></p>
+<pre><code class="lang-fasta">&gt;Sample_A Description
+ACgT--AA
+&gt;Sample_B
+ATGT--CA
+&gt;Sample_C
+CCGT--CC
+&gt;Sample_D
+-TGT--CT
+&gt;Sample_E
+.TGT--CG
+</code></pre>
+<p><strong>Protein alignment &#x2014; <code>example.faa</code></strong></p>
+<pre><code class="lang-fasta">&gt;Sample_A
+ARILWG--
+&gt;Sample_B
+AKLIWG--
+&gt;Sample_C
+ARILAG--
+&gt;Sample_D
+AKIVAG--
+&gt;Sample_E
+ARLLWG--
+</code></pre>
+<h1 id="layer-controlling-attributes">Layer controlling attributes</h1>
+<p>The alignment, top axis, and consensus sequence are shown by default. Other tracks are optional. The screenshots use the protein example so that the protein-only controls are visible. To show the same controls, use a protein alignment or choose <strong>Protein</strong> as the sequence type.</p>
+<h3 id="alignment"><code>alignment</code></h3>
+<ul>
+<li><strong><code>Layout</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_layout.jpg" alt="Layout controls for an alignment layer" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>offset</strong>: Set the horizontal distance from the tree to the matrix. Default: 30.<br></p>
+<p><button class="list-btn">2</button> <strong>column-width</strong>: Set the width of each alignment column. Default: 12.<br></p>
+<p><button class="list-btn">3</button> <strong>row-height-ratio</strong>: Set the fraction of leaf spacing occupied by the row. Default: 0.9.<br></p>
+<p><button class="list-btn">4</button> <strong>track-spacing</strong>: Set the space between the matrix, axis, and annotation tracks. Default: 10.</p>
+<p>Drag the matrix to move the layer horizontally without changing leaf alignment. The matrix and its tracks move together. The layer does not resize the main canvas; adjust the main <strong>canvas</strong> settings if needed. Figure export uses the current canvas bounds.</p>
+<ul>
+<li><strong><code>Column range</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_column_range.jpg" alt="Column range controls showing start, end, and reset" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>start</strong>: Set the first displayed alignment column, inclusive. Default: 1.<br></p>
+<p><button class="list-btn">2</button> <strong>end</strong>: Set the last displayed alignment column, inclusive. Default: the final column in the file.<br></p>
+<p><button class="list-btn">3</button> <strong>reset-range</strong>: Restore the full range.</p>
+<p>The displayed numbers remain the original column numbers. Cropping does not discard data or recompute the normalization range for the Quality track.</p>
+<ul>
+<li><strong><code>Color schemes</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_color_schemes.jpg" alt="Sequence type and color scheme selectors" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>sequence-type</strong>: Choose <strong>Auto</strong>, <strong>Nucleotide</strong>, or <strong>Protein</strong>. Auto treats the file as nucleotide if all its characters are nucleotide IUPAC letters or gaps; otherwise it selects protein. Override Auto for a protein alignment made up only of letters shared with the nucleotide alphabet.<br></p>
+<p><button class="list-btn">2</button> <strong>scheme</strong>: Choose <strong>Auto</strong>, <strong>Nucleotide</strong>, <strong>Zappo</strong>, <strong>Taylor</strong>, <strong>Clustal</strong>, <strong>None</strong>, or <strong>Custom</strong>. Auto uses Nucleotide for nucleotide data and Zappo for protein data. Clustal uses fixed nucleotide colors or column-dependent protein colors. None gives residues a white background; the gap background is set separately.</p>
+<ul>
+<li><strong><code>Custom colors</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_custom_colors.jpg" alt="Per-character color pickers for the Custom color scheme" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>Character color pickers</strong>: Select <strong>Custom</strong> under <strong>Color schemes</strong> to show this group, then edit the swatch for the character you want to recolor.</p>
+<ul>
+<li><strong><code>Text style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_text_style.jpg" alt="Matrix text, letter case, font size, color, and contrast controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the matrix letters. On by default.<br></p>
+<p><button class="list-btn">2</button> <strong>letter-case</strong>: Choose <strong>Original</strong>, <strong>Uppercase</strong>, or <strong>Lowercase</strong>. Default: Original. This changes the matrix display only; it does not change the file, statistics, or the original character shown on hover.<br></p>
+<p><button class="list-btn">3</button> <strong>font-size</strong>: Set the matrix letter size. Default: 11.<br></p>
+<p><button class="list-btn">4</button> <strong>fill</strong>: Set the letter color when automatic contrast is off.<br></p>
+<p><button class="list-btn">5</button> <strong>automatic-contrast</strong>: Choose a light or dark letter color based on the cell background. On by default.</p>
+<ul>
+<li><strong><code>Gap style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_gap_style.jpg" alt="Gap character visibility and background color controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>show-character</strong>: Show a hyphen in gap cells. On by default. Hiding it does not remove the gap from the alignment.<br></p>
+<p><button class="list-btn">2</button> <strong>fill</strong>: Set the gap cell background. Default: <code>#f4f4f4</code>.</p>
+<ul>
+<li><strong><code>Highlight</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_highlight.jpg" alt="Highlight controls with Reference selected" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>comparison</strong>: Choose <strong>None</strong>, <strong>Consensus</strong>, or <strong>Reference</strong>. Default: None.<br></p>
+<p><button class="list-btn">2</button> <strong>reference-id</strong>: Choose the matched sequence to use as a reference when Reference is selected.<br></p>
+<p><button class="list-btn">3</button> <strong>emphasize</strong>: Choose <strong>Matches</strong> (default) or <strong>Differences</strong>. If the comparison is a gap or the consensus is <code>.</code> or <code>+</code>, the column is not highlighted.<br></p>
+<p><button class="list-btn">4</button> <strong>show-other-as-dot</strong>: Replace non-emphasized residues with a middle dot (<code>&#xB7;</code>). On by default. If off, the other cells retain their letters and use a lighter background.<br></p>
+<p><button class="list-btn">5</button> <strong>dot-background</strong>: Keep the cell background behind replacement dots. On by default. Turning it off removes the background only from cells shown as dots.<br></p>
+<p><button class="list-btn">6</button> <strong>outline-reference</strong>: Outline the visible reference row. On by default when a reference is used.<br></p>
+<p><button class="list-btn">7</button> <strong>reference-stroke</strong>: Set the reference outline color.<br></p>
+<p><button class="list-btn">8</button> <strong>reference-stroke-width</strong>: Set the reference outline width. Default: 1.5; zero hides the stroke.</p>
+<ul>
+<li><strong><code>Statistics</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/alignment_statistics.jpg" alt="Statistics scope, consensus threshold, and gap controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>scope</strong>: Choose <strong>All matched sequences</strong> (default) or <strong>Visible leaves</strong>. The latter excludes rows hidden by collapsing a clade.<br></p>
+<p><button class="list-btn">2</button> <strong>consensus-threshold</strong>: Set the minimum Identity percentage that a most-frequent character must reach to be displayed as the consensus. Default: 50%.<br></p>
+<p><button class="list-btn">3</button> <strong>ignore-gaps</strong>: Exclude gaps from the Identity denominator. On by default. This also affects consensus thresholding, but not the denominator for Occupancy, protein Quality, or Clustal.</p>
+<h3 id="axis"><code>axis</code></h3>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/axis_display.jpg" alt="Axis visibility, position, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the alignment column axis. On by default.<br></p>
+<p><button class="list-btn">2</button> <strong>position</strong>: Place the axis above or below the matrix. Default: <strong>Top</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Move the axis down for positive values or up for negative values. Default: 0.</p>
+<ul>
+<li><strong><code>Text style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/axis_text_style.jpg" alt="Axis label font size, color, and rotation controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>font-size</strong>: Set the size of the column numbers. Default: 11.<br></p>
+<p><button class="list-btn">2</button> <strong>fill</strong>: Set the column number color.<br></p>
+<p><button class="list-btn">3</button> <strong>rotate</strong>: Rotate the numbers in degrees. Default: 0.</p>
+<ul>
+<li><strong><code>Tick</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/axis_tick.jpg" alt="Axis tick interval and line controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>interval-mode</strong>: Choose <strong>Auto</strong> (default) or <strong>Manual</strong> spacing.<br></p>
+<p><button class="list-btn">2</button> <strong>interval</strong>: Set the tick spacing in alignment columns in Manual mode. Default: 10.<br></p>
+<p><button class="list-btn">3</button> <strong>length</strong>: Set the tick mark length. Default: 6.<br></p>
+<p><button class="list-btn">4</button> <strong>stroke</strong>: Set the axis and tick color.<br></p>
+<p><button class="list-btn">5</button> <strong>stroke-width</strong>: Set the axis and tick line width. Default: 1.</p>
+<h3 id="consensus-seq"><code>consensus seq</code></h3>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/consensus_seq_display.jpg" alt="Consensus sequence visibility, title, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the consensus sequence. On by default.<br></p>
+<p><button class="list-btn">2</button> <strong>title</strong>: Edit the label beside the track. Default: <strong>Consensus</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Fine-tune the vertical position. Default: 0.</p>
+<ul>
+<li><strong><code>Text style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/consensus_seq_text_style.jpg" alt="Consensus sequence font size and text color controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>font-size</strong>: Set the consensus letter size. Default: 11.<br></p>
+<p><button class="list-btn">2</button> <strong>fill</strong>: Set the consensus letter color.</p>
+<ul>
+<li><strong><code>Color</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/consensus_seq_color.jpg" alt="Consensus sequence cell color controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>mode</strong>: Use the <strong>Alignment scheme</strong> (default) or a <strong>Solid</strong> cell background.<br></p>
+<p><button class="list-btn">2</button> <strong>fill</strong>: Set the uniform cell background in Solid mode.</p>
+<h3 id="conservation-bar"><code>conservation bar</code></h3>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/conservation_bar_display.jpg" alt="Conservation bar visibility, title, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the track. Off by default.<br></p>
+<p><button class="list-btn">2</button> <strong>title</strong>: Edit the track label. Default: <strong>Conservation</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Fine-tune the vertical position. Default: 0.</p>
+<ul>
+<li><strong><code>Bar style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/conservation_bar_bar_style.jpg" alt="Conservation bar height, colors, outline, and numeric label controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>height</strong>: Set the full-scale bar height. Default: 44.<br></p>
+<p><button class="list-btn">2</button> <strong>color-mode</strong>: Choose <strong>Solid</strong> (default) or <strong>Gradient</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>fill</strong>: Set the solid color or the high end of the gradient.<br></p>
+<p><button class="list-btn">4</button> <strong>low-color</strong>: Set the low end of the gradient.<br></p>
+<p><button class="list-btn">5</button> <strong>stroke</strong>: Set the bar outline color.<br></p>
+<p><button class="list-btn">6</button> <strong>stroke-width</strong>: Set the outline width. Default: 0.<br></p>
+<p><button class="list-btn">7</button> <strong>show-values</strong>: Add a row of values below the bar baseline. Off by default. Columns with no score are left blank.<br></p>
+<p><button class="list-btn">8</button> <strong>decimal-places</strong>: Set the number of digits after the decimal point, from 0 to 6. Default: 2.</p>
+<ul>
+<li><strong><code>Metric</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/conservation_bar_metric.jpg" alt="Protein conservation metric selector" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>method</strong>: Choose <strong>Identity</strong> (default) or <strong>Physicochemical</strong>, which scores shared residue properties. This group is shown for protein alignments; nucleotide alignments use Identity.</p>
+<h3 id="consensus-logo"><code>consensus logo</code></h3>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/consensus_logo_display.jpg" alt="Consensus logo visibility, title, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the logo. Off by default.<br></p>
+<p><button class="list-btn">2</button> <strong>title</strong>: Edit the track label. Default: <strong>Consensus logo</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Fine-tune the vertical position. Default: 0.</p>
+<ul>
+<li><strong><code>Logo style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/consensus_logo_logo_style.jpg" alt="Consensus logo height, scaling, and color controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>height</strong>: Set the full stack height. Default: 56.<br></p>
+<p><button class="list-btn">2</button> <strong>scale</strong>: In <strong>Equal height</strong> mode (default), all columns with residues have the same total target height. In <strong>Occupancy</strong> mode, columns with more gaps have shorter stacks.<br></p>
+<p><button class="list-btn">3</button> <strong>mode</strong>: Use the <strong>Alignment scheme</strong> (default) or a <strong>Solid</strong> letter color.<br></p>
+<p><button class="list-btn">4</button> <strong>fill</strong>: Set the uniform letter color in Solid mode.</p>
+<h3 id="quality-bar"><code>quality bar</code></h3>
+<p>This tab is available only for protein alignments.</p>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/quality_bar_display.jpg" alt="Protein quality bar visibility, title, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the track. Off by default.<br></p>
+<p><button class="list-btn">2</button> <strong>title</strong>: Edit the track label. Default: <strong>Quality (BLOSUM62)</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Fine-tune the vertical position. Default: 0.</p>
+<ul>
+<li><strong><code>Bar style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/quality_bar_bar_style.jpg" alt="Protein quality bar height, colors, outline, and numeric label controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>height</strong>: Set the full-scale bar height. Default: 44.<br></p>
+<p><button class="list-btn">2</button> <strong>color-mode</strong>: Choose <strong>Solid</strong> (default) or <strong>Gradient</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>fill</strong>: Set the solid color or the high end of the gradient.<br></p>
+<p><button class="list-btn">4</button> <strong>low-color</strong>: Set the low end of the gradient.<br></p>
+<p><button class="list-btn">5</button> <strong>stroke</strong>: Set the bar outline color.<br></p>
+<p><button class="list-btn">6</button> <strong>stroke-width</strong>: Set the outline width. Default: 0.<br></p>
+<p><button class="list-btn">7</button> <strong>show-values</strong>: Show the original, unnormalized Quality values below the baseline. Off by default.<br></p>
+<p><button class="list-btn">8</button> <strong>decimal-places</strong>: Set the displayed decimal places, from 0 to 6. Default: 2.</p>
+<h3 id="occupancy-bar"><code>occupancy bar</code></h3>
+<ul>
+<li><strong><code>Display</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/occupancy_bar_display.jpg" alt="Occupancy bar visibility, title, and offset controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>switch</strong>: Show or hide the track. Off by default.<br></p>
+<p><button class="list-btn">2</button> <strong>title</strong>: Edit the track label. Default: <strong>Occupancy</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>vertical-offset</strong>: Fine-tune the vertical position. Default: 0.</p>
+<ul>
+<li><strong><code>Bar style</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/occupancy_bar_bar_style.jpg" alt="Occupancy bar height, colors, outline, and numeric label controls" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>height</strong>: Set the full-scale bar height. Default: 44.<br></p>
+<p><button class="list-btn">2</button> <strong>color-mode</strong>: Choose <strong>Solid</strong> (default) or <strong>Gradient</strong>.<br></p>
+<p><button class="list-btn">3</button> <strong>fill</strong>: Set the solid color or the high end of the gradient.<br></p>
+<p><button class="list-btn">4</button> <strong>low-color</strong>: Set the low end of the gradient.<br></p>
+<p><button class="list-btn">5</button> <strong>stroke</strong>: Set the bar outline color.<br></p>
+<p><button class="list-btn">6</button> <strong>stroke-width</strong>: Set the outline width. Default: 0.<br></p>
+<p><button class="list-btn">7</button> <strong>show-values</strong>: Show the proportion or count below the baseline. Off by default.<br></p>
+<p><button class="list-btn">8</button> <strong>decimal-places</strong>: Set the displayed decimal places, from 0 to 6. Default: 2.</p>
+<ul>
+<li><strong><code>Value</code></strong></li>
+</ul>
+<div style="display:flex;justify-content: center;"><img src="img/multiple_sequence_alignment/occupancy_bar_value.jpg" alt="Occupancy proportion or count selector" style="width:25%;"></div>
+
+<p><button class="list-btn">1</button> <strong>unit</strong>: Choose <strong>Proportion</strong> (default) or <strong>Count</strong> for the label and tooltip. The bar height represents the same fraction in either mode.</p>
+<h1 id="how-scores-are-calculated">How scores are calculated</h1>
+<h2 id="counts-identity-consensus-and-occupancy">Counts, identity, consensus, and occupancy</h2>
+<p>Statistics are calculated from all matched sequences by default. With <strong>Visible leaves</strong>, only the matched rows currently visible in the tree participate. The range shown on the canvas does not change which sequences are counted. For all calculations below, case is ignored and both gap symbols are counted as gaps.</p>
+<p>For each column:</p>
+<ol>
+<li>Let <code>N</code> be the number of participating sequences, and <code>n</code> the number of non-gap characters. Count each non-gap symbol separately as <code>c(r)</code>. Let <code>m</code> be the largest of those counts.</li>
+<li><strong>Identity</strong> is <code>m / n</code> with <code>ignore-gaps</code> on and <code>m / N</code> with it off. An all-gap column has Identity 0. The Identity bar takes this fraction of the configured bar height.</li>
+<li><strong>Consensus:</strong> If <code>n = 0</code>, show <code>-</code>. Otherwise compare Identity with <code>consensus-threshold / 100</code>. Show <code>.</code> below the threshold. At or above the threshold, show <code>+</code> if several symbols tie for highest count; otherwise show the unique most frequent symbol.</li>
+<li><strong>Occupancy</strong> is <code>n / N</code>, regardless of the <code>ignore-gaps</code> switch. The bar always uses this fraction; <strong>Count</strong> shows <code>n</code> instead of the fraction in the tooltip and value label.</li>
+</ol>
+<p><strong>Worked example:</strong> The first nucleotide column above contains <code>A, A, C, -, .</code>. Here <code>N = 5</code>, <code>n = 3</code>, and <code>m = 2</code>. With gaps ignored, Identity is <code>2/3 = 0.6667&#x2026;</code>, so the default 50% threshold gives consensus <code>A</code>. With gaps included, Identity is <code>2/5 = 0.40</code>, so the consensus is <code>.</code>. Occupancy remains <code>3/5 = 0.60</code> in both cases, with a count of 3. With a full-scale bar height of 44, the three bar heights are about 29.33 for Identity ignoring gaps, 17.60 for Identity including gaps, and 26.40 for Occupancy.</p>
+<h2 id="consensus-logo-and-bar-display">Consensus logo and bar display</h2>
+<p>For each non-gap symbol <code>r</code>, calculate its fraction among the non-gap characters, <code>c(r) / n</code>. With full height <code>H</code>, its target height is:</p>
+<ul>
+<li><strong>Equal height:</strong> <code>H &#xD7; c(r) / n</code>.</li>
+<li><strong>Occupancy:</strong> <code>H &#xD7; c(r) / n &#xD7; n / N</code>, equivalent to <code>H &#xD7; c(r) / N</code>.</li>
+</ul>
+<p>The logo stacks lower-frequency letters from the bottom and higher-frequency letters above them. An all-gap column has no letters. Target letter heights below 0.2 drawing units are too small to draw. The logo shows <strong>frequency</strong>, not information content. With the example column and <code>H = 56</code>, the Equal height targets are <strong>37.33</strong> for A and <strong>18.67</strong> for C. In Occupancy mode they are <strong>22.40</strong> and <strong>11.20</strong>; the total height drops from 56 to 33.60.</p>
+<p>For a bar, the drawn height is <code>full-scale height &#xD7; score fraction</code>. For Gradient, interpolate between <code>low-color</code> and <code>fill</code> using the score fraction rounded to the nearest 1/32; this color rounding does not change the height. Numeric labels appear below the baseline when enabled and are rounded for display only.</p>
+<h2 id="protein-physicochemical-conservation">Protein physicochemical conservation</h2>
+<p>This metric counts identical presences <strong>or absences</strong> of a property in a column. It uses the following ten groups, based on the <a href="https://www.jalview.org/help/html/calculations/conservation.html" target="_blank">Jalview conservation method</a>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Property</th>
+<th style="text-align:left">Symbols in the group</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">Hydrophobic</td>
+<td style="text-align:left"><code>ILVCAGMFYWHKTX</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Polar</td>
+<td style="text-align:left"><code>YWHKREQDNSTX</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Small</td>
+<td style="text-align:left"><code>VCAGDNSTP</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Proline</td>
+<td style="text-align:left"><code>P</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Tiny</td>
+<td style="text-align:left"><code>AGS</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Aliphatic</td>
+<td style="text-align:left"><code>ILV</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Aromatic</td>
+<td style="text-align:left"><code>FYWH</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Positive</td>
+<td style="text-align:left"><code>HKR</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Negative</td>
+<td style="text-align:left"><code>ED</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Charged</td>
+<td style="text-align:left"><code>HKRED</code></td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>For this metric, only the standard 20 amino acids and <code>X</code> are treated as protein characters; other symbols count with gaps. If this gap count is at least 25% of <code>N</code>, the score is unavailable. This cutoff is independent of <code>ignore-gaps</code>.</li>
+<li>Below that cutoff, check each property across the column. A gap or unrecognized protein symbol is treated as having every property. Award one point if all entries have the property or if all entries lack it; award zero if the entries differ.</li>
+<li>The ten properties give up to 10 points. When all ten are conserved and only one non-gap symbol occurs, record 11 instead. The label is the integer score, formatted to the selected decimal places; the bar fraction is <code>score / 11</code>.</li>
+</ol>
+<p>For example, a gap-free column with <code>I</code> and <code>L</code> preserves all ten properties, but the two symbols differ, so it scores <strong>10</strong> and uses <strong>10/11</strong> of the bar height. An all-<code>I</code> column scores <strong>11</strong>.</p>
+<h2 id="protein-quality-blosum62">Protein Quality (BLOSUM62)</h2>
+<p>This is a relative score for a column in a protein alignment. It is not a sequencing quality or alignment confidence score. The calculation uses the <a href="https://sources.debian.org/data/main/j/jalview/2.11.4.1%2Bdfsg-1/resources/scoreModel/blosum62.scm" target="_blank">BLOSUM62 matrix bundled with Jalview 2.11.4.1</a>, including its scores for B, Z, and X. The steps below describe the implemented calculation rather than a pairwise average of substitution scores.</p>
+<ol>
+<li>For each recognized symbol, form a vector of its substitution scores against the standard 20 amino acids plus B, Z, and X (23 dimensions). The stop symbol <code>*</code> has a vector of &#x2212;4 in every dimension. Gaps and symbols outside these 24 recognized symbols also use the constant &#x2212;4 vector, but are counted as gaps.</li>
+<li>In each column and dimension, add the vectors weighted by their counts and divide by <code>N</code>. Include the gap vector. A stop contributes zero to this sum but still counts in <code>N</code>. Add the legacy offset <code>96/N &#x2212; 4</code> to every dimension to obtain the column centroid <code>C</code>.</li>
+<li>Compute <code>D = sum over symbols of (count &#xD7; Euclidean distance from its vector to C)</code>. This distance includes the gap entries and uses the &#x2212;4 vector for stops, even though stops added zero to the centroid sum. Let <code>Dmax</code> be the largest <code>D</code> across the full alignment, including hidden columns.</li>
+<li>Calculate the raw column quality <code>Q = (Dmax &#x2212; D) &#xD7; (N &#x2212; quality-gap-count) / N</code>. Stops count as occupied in this step. Find <code>Qmax</code> over the full alignment. The bar fraction is <code>Q / Qmax</code>, or 0 when <code>Qmax = 0</code>. The label and tooltip show <code>Q</code>, not the normalized fraction. The <code>ignore-gaps</code> switch does not change this calculation. Cropping does not change either maximum.</li>
+</ol>
+<p><strong>Worked example:</strong> Take 12 copies of <code>AIW-</code> and 12 copies of <code>ALA-</code>. Here <code>N = 24</code>, so the centroid offset is zero. The squared BLOSUM62 vector distances are 19 for I versus L and 354 for W versus A. A half-and-half column has each vector half the pairwise distance from the centroid. Therefore:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Column</th>
+<th style="text-align:left">Total distance <code>D</code></th>
+<th style="text-align:left">Raw quality <code>Q</code></th>
+<th style="text-align:left">Bar fraction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">A / A</td>
+<td style="text-align:left">0</td>
+<td style="text-align:left"><code>12 &#xD7; &#x221A;354 &#x2248; 225.78</code></td>
+<td style="text-align:left">1.000</td>
+</tr>
+<tr>
+<td style="text-align:left">I / L</td>
+<td style="text-align:left"><code>12 &#xD7; &#x221A;19</code></td>
+<td style="text-align:left"><code>12 &#xD7; (&#x221A;354 &#x2212; &#x221A;19) &#x2248; 173.47</code></td>
+<td style="text-align:left">0.768</td>
+</tr>
+<tr>
+<td style="text-align:left">W / A</td>
+<td style="text-align:left"><code>12 &#xD7; &#x221A;354</code></td>
+<td style="text-align:left">0</td>
+<td style="text-align:left">0</td>
+</tr>
+<tr>
+<td style="text-align:left">All gaps</td>
+<td style="text-align:left">0</td>
+<td style="text-align:left">0, because effective occupancy is zero</td>
+<td style="text-align:left">0</td>
+</tr>
+</tbody>
+</table>
+<h2 id="layout-ticks-and-color-calculations">Layout, ticks, and color calculations</h2>
+<ul>
+<li><strong>Column geometry:</strong> For displayed columns <code>start</code> through <code>end</code>, inclusive, matrix width is <code>(end &#x2212; start + 1) &#xD7; column-width</code>. The center of column <code>c</code> is <code>(c &#x2212; start + 0.5) &#xD7; column-width</code> from the left edge of the matrix. Row height is the smallest positive vertical spacing between displayed leaf positions times <code>row-height-ratio</code>, with a minimum of 1 drawing unit. When no positive spacing is available, the spacing used is 20 units before applying the ratio. The axis and enabled tracks are separated by <code>track-spacing</code>; a value row is included in the stack only when shown.</li>
+<li><strong>Tick spacing:</strong> Manual uses the integer part of <code>interval</code>, with a minimum of 1. Auto targets about one tick per 55 drawing units of matrix width, and chooses a D3 tick step for the visible range, also with a minimum of 1. The first tick is the first multiple of that step within the visible range. If there is no such multiple, the start column is used. Ticks use the original column numbers, not positions relative to the visible range.</li>
+<li><strong>Automatic contrast:</strong> For a background with RGB channels on a 0&#x2013;255 scale, compute <code>0.299 &#xD7; R + 0.587 &#xD7; G + 0.114 &#xD7; B</code>. Use white text below 130 and dark text (<code>#182320</code>) otherwise. For an unfilled replacement-dot cell, evaluate contrast against white.</li>
+<li><strong>Clustal:</strong> Nucleotide mode maps A to orange, C to red, G to green, and T/U to blue. In protein mode, calculate each column separately using <code>N</code>, including gaps, regardless of <code>ignore-gaps</code>. For <code>sum(S)</code>, add the counts for the symbols in <code>S</code>, then divide by <code>N</code>. For <code>dominant(S)</code>, check whether <strong>any one</strong> symbol in <code>S</code> exceeds 85%. All cutoffs are strict: exactly 60% does not pass <code>&gt;60%</code>. These are the implemented rules, based on the <a href="https://www.jalview.org/help/html/colourSchemes/clustal.html" target="_blank">Jalview ClustalX reference</a>.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Residues</th>
+<th style="text-align:left">Color</th>
+<th style="text-align:left">When applied</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">C</td>
+<td style="text-align:left">Pink</td>
+<td style="text-align:left"><code>dominant(C)</code>; takes precedence over blue</td>
+</tr>
+<tr>
+<td style="text-align:left">A, C, I, L, M, F, W, V</td>
+<td style="text-align:left">Blue</td>
+<td style="text-align:left"><code>sum(WLVIMAFCYHP) &gt; 60%</code> or <code>dominant(WYACPQFHILMV)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">H, Y</td>
+<td style="text-align:left">Cyan</td>
+<td style="text-align:left">Same condition as blue</td>
+</tr>
+<tr>
+<td style="text-align:left">K, R</td>
+<td style="text-align:left">Red</td>
+<td style="text-align:left"><code>sum(KR) &gt; 60%</code> or <code>dominant(KRQ)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">E</td>
+<td style="text-align:left">Magenta</td>
+<td style="text-align:left"><code>sum(KR) &gt; 60%</code>, <code>sum(DE) &gt; 50%</code>, <code>sum(QE) &gt; 50%</code>, or <code>dominant(EQD)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">D</td>
+<td style="text-align:left">Magenta</td>
+<td style="text-align:left"><code>sum(KR) &gt; 60%</code>, <code>sum(DE) &gt; 50%</code>, or <code>dominant(DEN)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">N</td>
+<td style="text-align:left">Green</td>
+<td style="text-align:left"><code>sum(N) &gt; 50%</code> or <code>dominant(ND)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">Q</td>
+<td style="text-align:left">Green</td>
+<td style="text-align:left"><code>sum(KR) &gt; 60%</code>, <code>sum(QE) &gt; 50%</code>, or <code>dominant(QTKR)</code></td>
+</tr>
+<tr>
+<td style="text-align:left">S, T</td>
+<td style="text-align:left">Green</td>
+<td style="text-align:left"><code>sum(WLVIMAFCYHP) &gt; 60%</code> or <code>sum(TS) &gt; 50%</code></td>
+</tr>
+<tr>
+<td style="text-align:left">G</td>
+<td style="text-align:left">Orange</td>
+<td style="text-align:left">Always</td>
+</tr>
+<tr>
+<td style="text-align:left">P</td>
+<td style="text-align:left">Yellow</td>
+<td style="text-align:left">Always</td>
+</tr>
+</tbody>
+</table>
+<p>For example, <code>A, I, L, -, .</code> gives a combined hydrophobic frequency of exactly <code>3/5 = 60%</code>; none of the three residues is dominant, so the blue rule does not apply. Residues without a matching rule are uncolored; gap backgrounds are set separately.</p>
+<p>The top image is a separate PNG rendering made with each matrix and consensus letter positioned individually, then converted to JPEG for this page. It does not indicate that the built-in PNG conversion path has changed.</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                <a href="gene_cluster.html" class="navigation navigation-prev " aria-label="Previous page: gene cluster">
+                    <i class="fa fa-angle-left"></i>
+                </a>
+                
+                
+                <a href="../legend.html" class="navigation navigation-next " aria-label="Next page: Legend">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    <script>
+        var gitbook = gitbook || [];
+        gitbook.push(function() {
+            gitbook.page.hasChanged({"page":{"title":"multiple sequence alignment","level":"1.3.2.30","depth":3,"next":{"title":"Legend","level":"1.3.3","depth":2,"path":"tree_annotation/legend.md","ref":"tree_annotation/legend.md","articles":[]},"previous":{"title":"gene cluster","level":"1.3.2.29","depth":3,"path":"tree_annotation/dataset_layer/gene_cluster.md","ref":"tree_annotation/dataset_layer/gene_cluster.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["livereload"],"pluginsConfig":{"livereload":{},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"}},"file":{"path":"tree_annotation/dataset_layer/multiple_sequence_alignment.md","mtime":"2026-12-03T04:55:20.873Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-03T04:55:30.749Z"},"basePath":"../..","book":{"language":""}});
+        });
+    </script>
+</div>
+
+        
+    <script src="../../gitbook/gitbook.js"></script>
+    <script src="../../gitbook/theme.js"></script>
+    
+        
+        <script src="../../gitbook/gitbook-plugin-livereload/plugin.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search-engine.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-search/search.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-sharing/buttons.js"></script>
+        
+    
+        
+        <script src="../../gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        
+    
+
+    </body>
+</html>
+
